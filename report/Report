@@ -1,0 +1,37 @@
+Introduction
+This report presents a descriptive analysis of hotel review data from TripAdvisor. The main goal is to identify patterns in hotel performance, traveler behavior, and review activity over time.
+The dataset includes hotels located in Las Vegas. It contains hotel-related information such as star rating, number of rooms, and available amenities. In addition, the data provides user information, including country of origin, continent, and traveler type. Review-specific details, such as review score, helpful votes, and the timing of reviews, are also included.
+The analysis is exploratory in nature. No predictive or machine learning models are applied.
+
+Data Preparation and Methodology
+Before the analysis, the dataset was cleaned to ensure reliable results. Records with missing values in key variables were removed or handled appropriately. As a result, only complete observations were used in the analysis.
+The analysis was conducted using Python. Pandas was used for data cleaning and aggregation, while Matplotlib was applied to create visualizations. The methodological approach is intentionally simple. It relies on basic descriptive techniques such as counting, grouping, and calculating averages to summarize patterns in the data.
+
+Descriptive Analysis and Key Findings
+Hotel Performance
+Overall, hotel review scores are high. Most reviews fall between four and five points. Very low ratings occur only rarely.
+This trend is clearly visible in the histogram of review scores. The strong clustering at high values suggests that guests are generally satisfied with their hotel stays in Las Vegas.
+
+Traveler Type Insights
+The distribution of reviews differs across traveler types. Couples represent the largest group of reviewers, with a total of 214 reviews. Families follow with 110 reviews. Friends and business travelers contribute 82 and 74 reviews, respectively.
+This indicates that leisure travel dominates the dataset. Business travel plays a smaller role. A comparison of review scores across traveler types shows only minor differences. Rating behavior appears to be relatively consistent, regardless of traveler type.
+
+Geographic Insights
+Most reviews originate from North America. In total, this region accounts for 295 reviews. Europe follows with 118 reviews, while other continents contribute far fewer reviews. Oceania provides 41 reviews, and Asia contributes 36. Africa and South America are each represented by only seven reviews.
+These results reflect the geographic location of the hotels and the main user groups of the platform. Consequently, the findings mainly capture the perspectives of North American and European travelers.
+
+Amenities and Hotel Characteristics
+Hotels offering amenities such as free internet, a gym, and a pool receive many reviews and maintain high average scores. However, these amenities seem to be standard rather than decisive factors for higher ratings.
+Hotels without free internet access are very rare in the dataset. Although reviews for these hotels come from different countries, the small number of cases limits further comparison.
+The relationship between hotel star rating and hotel size was also examined. Most hotels have four or more stars. A boxplot of the number of rooms by star rating shows that higher-star hotels tend to be larger. At the same time, variation in hotel size increases with higher star ratings.
+
+Temporal Review Patterns
+Review activity changes over time. Some months show clearly higher numbers of reviews, which indicates seasonal travel patterns. Reviews are also unevenly distributed across weekdays. This suggests that users often write reviews after returning from their trips.
+An analysis of travel periods shows that March to May is the most common period of stay, with 136 reviews. September to November follows with 124 reviews. December to February and June to August each account for 122 reviews. Overall, spring appears to be the most popular travel season among reviewers.
+
+Visual Analysis Summary
+Three main visualizations support the analysis. A histogram of review scores illustrates the generally positive sentiment of users. A boxplot of review scores by traveler type allows for a comparison across traveler groups. Finally, a boxplot of the number of rooms by hotel star rating highlights differences in hotel size across quality levels. All visualizations were saved in the „plots/“ folder.
+
+Conclusion
+This project provides a clear overview of hotel review behavior based on TripAdvisor data. The results show that most reviews are positive and concentrated at high rating values. Couples are the most frequent traveler type, and North America is the main source of reviews. Seasonal patterns are visible, with the highest review activity occurring in spring.
+In summary, the analysis offers useful insights into hotel review dynamics. It also creates a solid starting point for future work, such as predictive modeling or more advanced analytical approaches.
